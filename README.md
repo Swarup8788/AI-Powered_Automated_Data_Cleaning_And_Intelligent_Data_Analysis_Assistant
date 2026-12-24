@@ -1,4 +1,4 @@
-# **AI-Powered Data Cleaning & Analytics Assistant**
+# **AI-Powered-Automated-Data-Cleaning-Intelligent-Data-Analysis-Assistant**
 
 An intelligent data analytics application that automates dataset exploration, data cleaning, data quality checks, KPI generation, interactive visualization, AI-powered question answering, and sales forecasting.
 
