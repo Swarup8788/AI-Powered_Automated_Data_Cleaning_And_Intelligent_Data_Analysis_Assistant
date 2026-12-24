@@ -1,4 +1,4 @@
-AI-Powered Data Cleaning & Analytics Assistant
+# **AI-Powered Data Cleaning & Analytics Assistant**
 
 An intelligent data analytics application that automates dataset exploration, data cleaning, data quality checks, KPI generation, interactive visualization, AI-powered question answering, and sales forecasting.
 
@@ -223,16 +223,21 @@ Requests| Communication with Ollama API
 Project Structure
 
 AI_Data_Analyst_Platform/
+
 │
 ├── app.py
 │
+
 ├── requirements.txt
+
 │
 ├── data/
 │   ├── raw/
 │   └── cleaned/
 │
+
 ├── modules/
+
 │   ├── __init__.py
 │   ├── data_profiler.py
 │   ├── data_cleaner.py
