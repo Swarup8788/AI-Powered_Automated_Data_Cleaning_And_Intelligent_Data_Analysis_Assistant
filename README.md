@@ -2,15 +2,15 @@
 
 An intelligent data analytics application that automates dataset exploration, data cleaning, data quality checks, KPI generation, interactive visualization, AI-powered question answering, and sales forecasting.
 
-Project Overview
+# ***Project Overview***
 
 The AI-Powered Data Cleaning & Analytics Assistant is a Python-based application designed to simplify the data analysis process. It allows users to upload CSV or Excel datasets, identify data quality issues, clean data, generate business insights, explore interactive dashboards, ask questions using natural language, and forecast future sales.
 
 The application combines traditional data analytics techniques with AI and machine learning to transform raw datasets into meaningful business insights.
 
-Key Features
+# ***Key Features***
 
-1. Dataset Upload & Exploration
+# ***1. Dataset Upload & Exploration***
 
 - Upload CSV and Excel files.
 - Preview uploaded datasets.
@@ -18,7 +18,7 @@ Key Features
 - Explore column names and data types.
 - Generate basic statistical summaries.
 
-2. Automated Data Profiling
+# ***2. Automated Data Profiling***
 
 - Identify missing values.
 - Calculate missing value percentages.
@@ -27,7 +27,7 @@ Key Features
 - Generate column-wise data profiles.
 - Identify potential data quality issues.
 
-3. Automated Data Cleaning
+# ***3. Automated Data Cleaning***
 
 - Remove unnecessary spaces from column names and text values.
 - Convert empty strings into missing values.
@@ -37,7 +37,7 @@ Key Features
 - Handle missing categorical values using mode.
 - Generate a data cleaning report.
 
-4. Advanced Data Quality Checks
+# ***4. Advanced Data Quality Checks***
 
 - Detect potential data type mismatches.
 - Convert suitable numeric columns.
@@ -46,7 +46,7 @@ Key Features
 - Identify potential outliers using the IQR method.
 - Generate conversion, invalid-value, and outlier reports.
 
-5. Business KPI Analysis
+# ***5. Business KPI Analysis***
 
 - Generate key business performance indicators.
 - Calculate total revenue when suitable columns are available.
@@ -55,7 +55,7 @@ Key Features
 - Identify product performance.
 - Analyze sales trends.
 
-6. Interactive Business Intelligence Dashboard
+# ***6. Interactive Business Intelligence Dashboard***
 
 - Create interactive charts using Plotly.
 - Visualize revenue and other numerical metrics.
@@ -64,7 +64,7 @@ Key Features
 - View metric distributions and top-performing records.
 - Filter data and download filtered results.
 
-7. AI-Powered Data Assistant
+# ***7. AI-Powered Data Assistant***
 
 - Integrated with a locally running Ollama language model.
 - Ask questions about uploaded datasets using natural language.
@@ -73,7 +73,7 @@ Key Features
 - Identify top values and trends.
 - Display analysis results with AI-generated explanations.
 
-8. Machine Learning Sales Forecasting
+# ***8. Machine Learning Sales Forecasting***
 
 - Prepare historical data for forecasting.
 - Aggregate sales data by month.
@@ -82,11 +82,11 @@ Key Features
 - Visualize historical and predicted sales.
 - Display forecast summaries and downloadable results.
 
-Project Workflow
+# ***Project Workflow***
 
 The application follows an eight-step data analytics workflow:
 
-Step 1: Upload & Explore Dataset
+# ***Step 1: Upload & Explore Dataset***
 
 The user uploads a CSV or Excel file.
 
@@ -97,9 +97,9 @@ The application reads the dataset and displays:
 - Column names and data types
 - Basic statistical information
 
-Output: Uploaded raw dataset and initial overview.
+# Output: Uploaded raw dataset and initial overview.
 
-Step 2: Data Profiling
+# ***Step 2: Data Profiling***
 
 The application examines the dataset to understand its structure and quality.
 
@@ -111,9 +111,9 @@ It checks:
 - Empty columns
 - Potential data quality issues
 
-Output: Dataset profile and quality report.
+# Output: Dataset profile and quality report.
 
-Step 3: Basic Data Cleaning
+# ***Step 3: Basic Data Cleaning***
 
 The application performs basic cleaning operations to improve data consistency.
 
@@ -124,9 +124,9 @@ It:
 - Removes duplicate records.
 - Fills missing numeric and categorical values using selected strategies.
 
-Output: Cleaned dataset and cleaning report.
+# Output: Cleaned dataset and cleaning report.
 
-Step 4: Advanced Data Cleaning
+# ***Step 4: Advanced Data Cleaning***
 
 The application performs additional data quality checks.
 
@@ -137,11 +137,11 @@ It:
 - Detects potential outliers using the IQR method.
 - Generates detailed quality reports.
 
-Output: Advanced cleaned dataset and validation reports.
+# Output: Advanced cleaned dataset and validation reports.
 
-Note: Outliers are identified and reported; they are not automatically removed.
+# Note: Outliers are identified and reported; they are not automatically removed.
 
-Step 5: Business KPI Generation
+# ***Step 5: Business KPI Generation***
 
 The application analyzes available business-related columns and calculates relevant KPIs.
 
@@ -156,9 +156,9 @@ Examples:
 
 It also analyzes product performance and sales trends when the required columns are available.
 
-Output: Business KPI summary and performance insights.
+# Output: Business KPI summary and performance insights.
 
-Step 6: Interactive Dashboard
+# ***Step 6: Interactive Dashboard***
 
 The application transforms the analyzed dataset into interactive visualizations.
 
@@ -171,9 +171,9 @@ Users can:
 - Analyze product and category performance.
 - Download filtered data.
 
-Output: Interactive business intelligence dashboard.
+# Output: Interactive business intelligence dashboard.
 
-Step 7: AI-Powered Question Answering
+# ***Step 7: AI-Powered Question Answering***
 
 The user asks questions about the uploaded dataset in natural language.
 
@@ -187,9 +187,9 @@ Example questions:
 
 The AI assistant interprets supported questions, executes validated Pandas operations, and explains the results in simple language.
 
-Output: Analytical results and AI-generated explanations.
+# Output: Analytical results and AI-generated explanations.
 
-Step 8: Sales Forecasting
+# ***Step 8: Sales Forecasting***
 
 The application uses historical date and sales information to estimate future performance.
 
@@ -203,24 +203,24 @@ Workflow:
 6. Generate future predictions.
 7. Display historical and forecast trends.
 
-Output: Forecasted sales values, trend visualization, and forecast summary.
+# Output: Forecasted sales values, trend visualization, and forecast summary.
 
-Note: This is a basic trend-based forecasting model. It does not currently account for seasonality, external business factors, or prediction uncertainty.
+# Note: This is a basic trend-based forecasting model. It does not currently account for seasonality, external business factors, or prediction uncertainty.
 
-Technology Stack
+# ***Technology Stack***
 
 Technology| Purpose
-Python| Core programming language
-Pandas| Data manipulation and analysis
-NumPy| Numerical operations
-Streamlit| Interactive web application
-Plotly| Interactive data visualization
-Scikit-learn| Machine learning and forecasting
-Ollama| Local AI model integration
-OpenPyXL| Excel file handling
-Requests| Communication with Ollama API
+1.Python| Core programming language
+2.Pandas| Data manipulation and analysis
+3.NumPy| Numerical operations
+4.Streamlit| Interactive web application
+5.Plotly| Interactive data visualization
+6.Scikit-learn| Machine learning and forecasting
+7.Ollama| Local AI model integration
+8.OpenPyXL| Excel file handling
+9.Requests| Communication with Ollama API
 
-Project Structure
+# ***Project Structure***
 
 AI_Data_Analyst_Platform/
 
@@ -249,7 +249,7 @@ AI_Data_Analyst_Platform/
 │
 └── reports/
 
-Installation & Setup
+# ***Installation & Setup***
 
 Prerequisites
 
@@ -258,13 +258,13 @@ Prerequisites
 - Git
 - Ollama
 
-Step 1: Clone the Repository
+# Step 1: Clone the Repository
 
 git clone YOUR_GITHUB_REPOSITORY_URL
 
 cd AI_Data_Analyst_Platform
 
-Step 2: Create a Virtual Environment
+# Step 2: Create a Virtual Environment
 
 python -m venv venv
 
@@ -272,7 +272,7 @@ Activate it on Windows:
 
 venv\Scripts\activate
 
-Step 3: Install Dependencies
+# Step 3: Install Dependencies
 
 pip install -r requirements.txt
 
@@ -280,7 +280,7 @@ If you do not have a requirements file yet, install:
 
 pip install streamlit pandas numpy plotly openpyxl scikit-learn requests
 
-Step 4: Set Up Ollama
+# Step 4: Set Up Ollama
 
 Install Ollama and download the model:
 
@@ -294,7 +294,7 @@ The AI assistant uses the local Ollama API at:
 
 http://localhost:11434/api/chat
 
-Step 5: Run the Application
+# Step 5: Run the Application
 
 Open the project directory in VS Code and execute:
 
@@ -302,7 +302,7 @@ streamlit run app.py
 
 The application will open in your browser.
 
-Example Use Case
+# Example Use Case
 
 Consider an e-commerce sales dataset containing:
 
@@ -315,7 +315,7 @@ Consider an e-commerce sales dataset containing:
 - Unit Price
 - Revenue
 
-A user uploads this dataset and follows the application workflow:
+# A user uploads this dataset and follows the application workflow:
 
 1. Explores the original sales data.
 2. Identifies missing values and duplicate records.
@@ -328,7 +328,7 @@ A user uploads this dataset and follows the application workflow:
 
 This helps users move from raw sales data to business analysis and trend-based predictions within one application.
 
-Important Notes & Limitations
+# Important Notes & Limitations
 
 - The application supports CSV and Excel datasets.
 - KPI generation depends on the availability and detection of relevant columns.
@@ -339,7 +339,7 @@ Important Notes & Limitations
 - Forecasting uses Linear Regression and should be treated as an estimate, not a guaranteed prediction.
 - Results should be validated before using them for real business decisions.
 
-Future Enhancements
+# Future Enhancements
 
 - Automated data cleaning recommendations.
 - More advanced data quality validation rules.
@@ -350,11 +350,12 @@ Future Enhancements
 - User authentication and deployment.
 - Larger dataset optimization.
 
-Project Objective
+# Project Objective
 
 The main objective of this project is to build an intelligent, automated analytics platform that reduces manual data preparation efforts and helps users understand datasets, monitor data quality, generate business insights, and explore future trends through AI and machine learning.
 
-Author
+# ***Author***
+# ***Swarup Bhosale***
 
 Swarup Bhosale
 
